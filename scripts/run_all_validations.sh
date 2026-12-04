@@ -9,7 +9,14 @@
 cd "$(dirname "$0")/.." || exit 1
 
 # Activate virtual environment
-source venv/bin/activate || exit 1
+if [ -f ".venv/bin/activate" ]; then
+    source ".venv/bin/activate"
+elif [ -f "venv/bin/activate" ]; then
+    source "venv/bin/activate"
+else
+    echo "ERROR: Virtual environment not found."
+    exit 1
+fi
 
 mkdir -p reports
 
