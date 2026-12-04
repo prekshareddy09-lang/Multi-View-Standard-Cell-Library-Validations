@@ -1,0 +1,46 @@
+
+{
+  "project": {
+    "name": "Standard Cell Library Validation Framework",
+    "framework_version": "2.0.0",
+    "library_name": "sample_stdcell",
+    "library_version": "1.0"
+  },
+  "inputs": {
+    "verilog": "verilog_files/standard_cells.v",
+    "liberty": "liberty_files/standard_cells.lib",
+    "lef": "lef_files/standard_cells.lef",
+    "gds": "gds_files/standard_cells.gds"
+  },
+  "validation": {
+    "multi_view": true,
+    "syntax": true,
+    "cross_view": true,
+    "area": true,
+    "boolean_function": true,
+    "pin_consistency": true,
+    "timing_power": true,
+    "timing_tables": true,
+    "version_comparison": true,
+    "regression": true,
+    "fault_injection": true,
+    "gds_validation": false
+  },
+  "policy": {
+    "fail_on_error": true,
+    "fail_on_warning": false,
+    "strict_mode": true
+  },
+  "reporting": {
+    "output_directory": "reports",
+    "formats": ["text", "csv", "html"]
+  },
+  "severity": {
+    "missing_input": "ERROR",
+    "missing_cell": "ERROR",
+    "pin_mismatch": "ERROR",
+    "invalid_area": "ERROR",
+    "missing_optional_power": "WARNING",
+    "library_version_change": "WARNING"
+  }
+}

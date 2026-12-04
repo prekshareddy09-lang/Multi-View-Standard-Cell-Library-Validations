@@ -1,0 +1,166 @@
+{
+    "project": "Standard Cell Library Validation Framework",
+    "library": "sample_stdcell",
+    "library_version": "1.0",
+    "framework_version": "2.0.0",
+    "validation_summary": {
+        "total_findings": 13,
+        "severity_counts": {
+            "CRITICAL": 0,
+            "INFO": 13,
+            "WARNING": 0,
+            "ERROR": 0
+        },
+        "release_blocked": false,
+        "release_status": "ELIGIBLE"
+    },
+    "change_impact_summary": {
+        "total_changes": 1,
+        "severity_counts": {
+            "INFO": 0,
+            "WARNING": 1,
+            "ERROR": 0
+        }
+    },
+    "library_changes": [
+        {
+            "code": "AREA-CHANGE",
+            "cell": "NAND2_X1",
+            "change_type": "AREA_CHANGED",
+            "severity": "WARNING",
+            "old_value": 1.5,
+            "new_value": 1.6,
+            "message": "Area changed from 1.5 to 1.6",
+            "pin": null,
+            "timing_attribute": null,
+            "percentage_change": null
+        }
+    ],
+    "release_policy": {
+        "status": "REVIEW_REQUIRED",
+        "approved": false,
+        "blocking_errors": 0,
+        "pending_warnings": 1,
+        "message": "Manual approval required for warnings"
+    },
+    "final_release_status": "REVIEW_REQUIRED",
+    "stage_findings": [
+        {
+            "code": "STAGE-001",
+            "severity": "INFO",
+            "stage": "1",
+            "message": "Library Parser: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635641+00:00"
+        },
+        {
+            "code": "STAGE-002",
+            "severity": "INFO",
+            "stage": "2",
+            "message": "Cell Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635668+00:00"
+        },
+        {
+            "code": "STAGE-003",
+            "severity": "INFO",
+            "stage": "3",
+            "message": "Cross-View Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635673+00:00"
+        },
+        {
+            "code": "STAGE-004",
+            "severity": "INFO",
+            "stage": "4",
+            "message": "Area Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635678+00:00"
+        },
+        {
+            "code": "STAGE-005",
+            "severity": "INFO",
+            "stage": "5",
+            "message": "Boolean Function Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635682+00:00"
+        },
+        {
+            "code": "STAGE-006",
+            "severity": "INFO",
+            "stage": "6",
+            "message": "Pin Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635686+00:00"
+        },
+        {
+            "code": "STAGE-007",
+            "severity": "INFO",
+            "stage": "7",
+            "message": "Timing and Power Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635690+00:00"
+        },
+        {
+            "code": "STAGE-008",
+            "severity": "INFO",
+            "stage": "8",
+            "message": "Timing Table Validation: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635696+00:00"
+        },
+        {
+            "code": "STAGE-009",
+            "severity": "INFO",
+            "stage": "9",
+            "message": "Library Version Comparison: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635699+00:00"
+        },
+        {
+            "code": "STAGE-010",
+            "severity": "INFO",
+            "stage": "10",
+            "message": "Complete Regression Test Suite: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635794+00:00"
+        },
+        {
+            "code": "STAGE-011",
+            "severity": "INFO",
+            "stage": "11",
+            "message": "Fault Injection Tests: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635800+00:00"
+        },
+        {
+            "code": "STAGE-012",
+            "severity": "INFO",
+            "stage": "12",
+            "message": "Release Report Tests: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635804+00:00"
+        },
+        {
+            "code": "STAGE-013",
+            "severity": "INFO",
+            "stage": "13",
+            "message": "Release Policy Tests: PASS",
+            "cell": null,
+            "source_file": "/home/preksha/LIBRARY_VALIDATION_FRAMEWORK/reports/validation_report.csv",
+            "timestamp": "2026-12-04T10:10:47.635808+00:00"
+        }
+    ]
+}

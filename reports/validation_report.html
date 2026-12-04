@@ -1,0 +1,374 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Standard Cell Library Release Dashboard</title>
+
+        <style>
+
+            body {
+                font-family: Arial, sans-serif;
+                margin: 30px;
+                background: #f3f5f8;
+                color: #263238;
+            }
+
+            h1, h2 {
+                color: #17365d;
+            }
+
+            .header {
+                background: #17365d;
+                color: white;
+                padding: 25px;
+                border-radius: 8px;
+            }
+
+            .header h1 {
+                color: white;
+                margin-top: 0;
+            }
+
+            .summary {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+                gap: 15px;
+                margin: 25px 0;
+            }
+
+            .card {
+                background: white;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            }
+
+            .card h3 {
+                color: #607d8b;
+                margin-top: 0;
+                font-size: 14px;
+            }
+
+            .value {
+                font-size: 26px;
+                font-weight: bold;
+            }
+
+            .pass {
+                color: #16803c;
+                font-weight: bold;
+            }
+
+            .fail, .error {
+                color: #c62828;
+                font-weight: bold;
+            }
+
+            .warning {
+                color: #b77900;
+                font-weight: bold;
+            }
+
+            .info {
+                color: #1565c0;
+                font-weight: bold;
+            }
+
+            .section {
+                background: white;
+                padding: 22px;
+                margin-top: 25px;
+                border-radius: 8px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            }
+
+            .table-container {
+                overflow-x: auto;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                background: white;
+                margin-top: 15px;
+                min-width: 650px;
+            }
+
+            th, td {
+                padding: 12px;
+                border: 1px solid #ddd;
+                text-align: left;
+                vertical-align: top;
+            }
+
+            th {
+                background: #17365d;
+                color: white;
+            }
+
+            tr:nth-child(even) {
+                background: #f7f9fb;
+            }
+
+            .footer {
+                text-align: center;
+                color: #607d8b;
+                margin-top: 30px;
+                font-size: 13px;
+            }
+
+        </style>
+    </head>
+
+    <body>
+
+        <div class="header">
+            <h1>Standard Cell Library Release Dashboard</h1>
+            <p>Standard Cell Library Validation Framework</p>
+            <p>Library: sample_stdcell |
+               Version: 1.0</p>
+            <p>Generated: 04-12-2026 15:40:47</p>
+        </div>
+
+        <div class="summary">
+
+            <div class="card">
+                <h3>Total Validations</h3>
+                <div class="value">13</div>
+            </div>
+
+            <div class="card">
+                <h3>Passed</h3>
+                <div class="value pass">13</div>
+            </div>
+
+            <div class="card">
+                <h3>Failed</h3>
+                <div class="value fail">0</div>
+            </div>
+
+            <div class="card">
+                <h3>Total Library Changes</h3>
+                <div class="value">1</div>
+            </div>
+
+            <div class="card">
+                <h3>Warnings</h3>
+                <div class="value warning">1</div>
+            </div>
+
+            <div class="card">
+                <h3>Errors</h3>
+                <div class="value error">0</div>
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Final Release Decision</h2>
+
+            <h2 class="warning">
+                REVIEW_REQUIRED
+            </h2>
+
+            <p>
+                Policy: REVIEW_REQUIRED
+            </p>
+
+            <p>
+                Approved: False
+            </p>
+
+            <p>
+                Pending warnings:
+                1
+            </p>
+
+            <p>
+                Blocking errors:
+                0
+            </p>
+
+            <p>
+                Manual approval required for warnings
+            </p>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Library Change Impact Analysis</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <tr>
+                        <th>Cell</th>
+                        <th>Change Type</th>
+                        <th>Pin</th>
+                        <th>Timing Attribute</th>
+                        <th>Old Value</th>
+                        <th>New Value</th>
+                        <th>Change (%)</th>
+                        <th>Severity</th>
+                        <th>Details</th>
+                    </tr>
+
+                    
+        <tr>
+            <td>NAND2_X1</td>
+            <td>AREA_CHANGED</td>
+            <td>-</td>
+            <td>-</td>
+            <td>1.5</td>
+            <td>1.6</td>
+            <td>-</td>
+            <td class="warning">
+                WARNING
+            </td>
+            <td>Area changed from 1.5 to 1.6</td>
+        </tr>
+        
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Validation Stage Results</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <tr>
+                        <th>Stage</th>
+                        <th>Validation</th>
+                        <th>Status</th>
+                    </tr>
+
+                    
+        <tr>
+            <td>1</td>
+            <td>Library Parser</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>2</td>
+            <td>Cell Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>3</td>
+            <td>Cross-View Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>4</td>
+            <td>Area Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>5</td>
+            <td>Boolean Function Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>6</td>
+            <td>Pin Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>7</td>
+            <td>Timing and Power Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>8</td>
+            <td>Timing Table Validation</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>9</td>
+            <td>Library Version Comparison</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>10</td>
+            <td>Complete Regression Test Suite</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>11</td>
+            <td>Fault Injection Tests</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>12</td>
+            <td>Release Report Tests</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+        <tr>
+            <td>13</td>
+            <td>Release Policy Tests</td>
+            <td class="pass">
+                PASS
+            </td>
+        </tr>
+        
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Generated by Standard Cell Library Validation Framework
+        </div>
+
+    </body>
+    </html>
+    

@@ -1,0 +1,361 @@
+STANDARD CELL LIBRARY VALIDATION REPORT
+Date: Friday 04 December 2026 03:40:46 PM IST
+========================================
+
+
+========== CELL SUMMARY ==========
+VERILOG CELLS: ['INV_X1', 'NAND2_X1', 'NOR2_X1']
+LIBERTY CELLS: ['INV_X1', 'NAND2_X1', 'NOR2_X1']
+LEF CELLS: ['INV_X1', 'NAND2_X1', 'NOR2_X1']
+
+========== VERILOG PIN DETAILS ==========
+
+INV_X1
+  A: input
+  Y: output
+
+NAND2_X1
+  A: input
+  B: input
+  Y: output
+
+NOR2_X1
+  A: input
+  B: input
+  Y: output
+
+========== LIBERTY PIN DETAILS ==========
+
+INV_X1
+  A: input
+  Y: output
+
+NAND2_X1
+  A: input
+  B: input
+  Y: output
+
+NOR2_X1
+  A: input
+  B: input
+  Y: output
+
+========== LEF PIN DETAILS ==========
+
+INV_X1
+  A: input
+  Y: output
+
+NAND2_X1
+  A: input
+  B: input
+  Y: output
+
+NOR2_X1
+  A: input
+  B: input
+  Y: output
+
+===== MULTI-VIEW CELL VALIDATION =====
+PASS: INV_X1 present in all views
+PASS: NAND2_X1 present in all views
+PASS: NOR2_X1 present in all views
+
+Total cells: 3
+Passed: 3
+Failed: 0
+
+========== CROSS-VIEW VALIDATION ==========
+
+Checking cell: INV_X1
+PASS: Cell present in all three views
+PASS: Pin A present in all views
+PASS: A direction = input
+PASS: Pin Y present in all views
+PASS: Y direction = output
+
+Checking cell: NAND2_X1
+PASS: Cell present in all three views
+PASS: Pin A present in all views
+PASS: A direction = input
+PASS: Pin B present in all views
+PASS: B direction = input
+PASS: Pin Y present in all views
+PASS: Y direction = output
+
+Checking cell: NOR2_X1
+PASS: Cell present in all three views
+PASS: Pin A present in all views
+PASS: A direction = input
+PASS: Pin B present in all views
+PASS: B direction = input
+PASS: Pin Y present in all views
+PASS: Y direction = output
+
+========== VALIDATION SUMMARY ==========
+Passed checks: 8
+Failed checks: 0
+RESULT: ALL CHECKS PASSED
+
+========== CELL AREA VALIDATION ==========
+
+Checking cell: INV_X1
+Liberty area       : 1.0
+LEF width          : 0.4
+LEF height         : 1.4
+LEF physical area  : 0.5599999999999999
+PASS: Liberty area is positive
+PASS: LEF dimensions are positive
+
+Checking cell: NAND2_X1
+Liberty area       : 1.5
+LEF width          : 0.6
+LEF height         : 1.4
+LEF physical area  : 0.84
+PASS: Liberty area is positive
+PASS: LEF dimensions are positive
+
+Checking cell: NOR2_X1
+Liberty area       : 1.5
+LEF width          : 0.6
+LEF height         : 1.4
+LEF physical area  : 0.84
+PASS: Liberty area is positive
+PASS: LEF dimensions are positive
+
+========== VALIDATION SUMMARY ==========
+Passed checks: 6
+Failed checks: 0
+RESULT: ALL AREA CHECKS PASSED
+
+========== BOOLEAN FUNCTION VALIDATION ==========
+
+Checking cell: INV_X1
+Liberty function : !A
+Verilog logic    : ~A
+PASS: Liberty function is correct
+PASS: Verilog logic is correct
+
+Checking cell: NAND2_X1
+Liberty function : !(A & B)
+Verilog logic    : ~(A & B)
+PASS: Liberty function is correct
+PASS: Verilog logic is correct
+
+Checking cell: NOR2_X1
+Liberty function : !(A | B)
+Verilog logic    : ~(A | B)
+PASS: Liberty function is correct
+PASS: Verilog logic is correct
+
+========== VALIDATION SUMMARY ==========
+Passed checks: 6
+Failed checks: 0
+RESULT: ALL BOOLEAN CHECKS PASSED
+
+========== PIN CONSISTENCY VALIDATION ==========
+
+Checking cell: INV_X1
+PASS: No duplicate pins
+PASS: Pin names match in all views
+PASS: Pin directions match
+
+Checking cell: NAND2_X1
+PASS: No duplicate pins
+PASS: Pin names match in all views
+PASS: Pin directions match
+
+Checking cell: NOR2_X1
+PASS: No duplicate pins
+PASS: Pin names match in all views
+PASS: Pin directions match
+
+========== VALIDATION SUMMARY ==========
+Passed checks: 9
+Failed checks: 0
+RESULT: ALL PIN CHECKS PASSED
+
+========== TIMING AND POWER ATTRIBUTE VALIDATION ==========
+
+LIBRARY ATTRIBUTES
+PASS: time_unit is present
+PASS: voltage_unit is present
+PASS: current_unit is present
+PASS: capacitive_load_unit is present
+
+CELL AREA VALIDATION
+
+Checking cell: INV_X1
+PASS: area = 1.0
+INFO: cell_leakage_power not provided in sample library
+
+Checking cell: NAND2_X1
+PASS: area = 1.5
+INFO: cell_leakage_power not provided in sample library
+
+Checking cell: NOR2_X1
+PASS: area = 1.5
+INFO: cell_leakage_power not provided in sample library
+
+========== VALIDATION SUMMARY ==========
+Passed checks: 7
+Failed checks: 0
+RESULT: ALL AVAILABLE ATTRIBUTE CHECKS PASSED
+
+========== TIMING TABLE VALIDATION ==========
+Templates found: 1
+Cells found: 3
+
+Checking cell: INV_X1
+  Timing group 1
+  PASS: related_pin = A
+  PASS: cell_rise table valid (2 x 2)
+  PASS: cell_fall table valid (2 x 2)
+
+Checking cell: NAND2_X1
+  Timing group 1
+  PASS: related_pin = A
+  PASS: cell_rise table valid (2 x 2)
+  PASS: cell_fall table valid (2 x 2)
+
+Checking cell: NOR2_X1
+  Timing group 1
+  PASS: related_pin = A
+  PASS: cell_rise table valid (2 x 2)
+  PASS: cell_fall table valid (2 x 2)
+
+========== VALIDATION SUMMARY ==========
+Passed checks: 9
+Failed checks: 0
+RESULT: ALL TIMING TABLE CHECKS PASSED
+Old library cells: 3
+New library cells: 3
+
+========== LIBRARY VERSION COMPARISON ==========
+
+NEW CELLS:
+None
+
+REMOVED CELLS:
+None
+
+Checking cell: INV_X1
+PASS: Area unchanged (1.0)
+
+Checking cell: NAND2_X1
+AREA CHANGED: 1.5 -> 1.6
+
+Checking cell: NOR2_X1
+PASS: Area unchanged (1.5)
+
+========== COMPARISON SUMMARY ==========
+Unchanged checks: 42
+Detected changes: 1
+Timing warnings: 0
+Timing errors: 0
+RESULT: LIBRARY DIFFERENCES DETECTED
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /home/preksha/LIBRARY_VALIDATION_FRAMEWORK/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/preksha/LIBRARY_VALIDATION_FRAMEWORK
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 54 items
+
+tests/test_change_impact_analyzer.py::test_timing_increase_creates_warning PASSED [  1%]
+tests/test_change_impact_analyzer.py::test_timing_decrease_creates_info PASSED [  3%]
+tests/test_change_impact_analyzer.py::test_missing_timing_table_creates_error PASSED [  5%]
+tests/test_change_impact_analyzer.py::test_timing_dimension_mismatch_creates_error PASSED [  7%]
+tests/test_change_impact_analyzer.py::test_timing_warning_requires_release_review PASSED [  9%]
+tests/test_change_impact_analyzer.py::test_timing_error_blocks_release PASSED [ 11%]
+tests/test_config_manager.py::test_valid_configuration_loads PASSED      [ 12%]
+tests/test_config_manager.py::test_project_version_is_available PASSED   [ 14%]
+tests/test_config_manager.py::test_input_paths_resolve PASSED            [ 16%]
+tests/test_config_manager.py::test_missing_configuration_file PASSED     [ 18%]
+tests/test_config_manager.py::test_invalid_json PASSED                   [ 20%]
+tests/test_config_manager.py::test_missing_required_section PASSED       [ 22%]
+tests/test_config_manager.py::test_invalid_validation_switch PASSED      [ 24%]
+tests/test_config_manager.py::test_invalid_policy_value PASSED           [ 25%]
+tests/test_fault_injection.py::test_negative_delay_detection PASSED      [ 27%]
+tests/test_fault_injection.py::test_original_library_is_clean PASSED     [ 29%]
+tests/test_fault_injection.py::test_faulty_library_is_separate PASSED    [ 31%]
+tests/test_library_parser.py::test_parse_verilog_cells PASSED            [ 33%]
+tests/test_library_parser.py::test_parse_liberty_cells PASSED            [ 35%]
+tests/test_library_parser.py::test_parse_lef_cells PASSED                [ 37%]
+tests/test_library_parser.py::test_missing_file_raises_error PASSED      [ 38%]
+tests/test_library_version.py::test_library_cells_exist PASSED           [ 40%]
+tests/test_library_version.py::test_cell_area PASSED                     [ 42%]
+tests/test_library_version.py::test_pin_details PASSED                   [ 44%]
+tests/test_library_version.py::test_version_area_change PASSED           [ 46%]
+tests/test_library_version.py::test_version_cell_count PASSED            [ 48%]
+tests/test_library_version.py::test_timing_delay_increase_detected PASSED [ 50%]
+tests/test_library_version.py::test_timing_delay_decrease_detected PASSED [ 51%]
+tests/test_library_version.py::test_missing_timing_table_detected PASSED [ 53%]
+tests/test_library_version.py::test_timing_table_dimension_mismatch PASSED [ 55%]
+tests/test_library_version.py::test_unchanged_timing_values PASSED       [ 57%]
+tests/test_release_policy.py::test_warning_requires_manual_approval PASSED [ 59%]
+tests/test_release_policy.py::test_approved_warning_allows_release PASSED [ 61%]
+tests/test_release_policy.py::test_error_blocks_release PASSED           [ 62%]
+tests/test_release_policy.py::test_error_blocks_even_if_warning_is_approved PASSED [ 64%]
+tests/test_release_policy.py::test_info_does_not_block_release PASSED    [ 66%]
+tests/test_release_policy.py::test_invalid_severity_is_rejected PASSED   [ 68%]
+tests/test_release_report.py::test_all_stages_pass_make_report_review_required PASSED [ 70%]
+tests/test_release_report.py::test_failed_stage_blocks_release PASSED    [ 72%]
+tests/test_release_report.py::test_missing_csv_raises_error PASSED       [ 74%]
+tests/test_release_report.py::test_missing_required_columns_raises_error PASSED [ 75%]
+tests/test_release_report.py::test_invalid_status_raises_error PASSED    [ 77%]
+tests/test_validation_result.py::test_valid_result_creation PASSED       [ 79%]
+tests/test_validation_result.py::test_invalid_severity_rejected PASSED   [ 81%]
+tests/test_validation_result.py::test_error_blocks_release PASSED        [ 83%]
+tests/test_validation_result.py::test_warning_does_not_block_by_default PASSED [ 85%]
+tests/test_validation_result.py::test_warning_blocks_when_policy_enabled PASSED [ 87%]
+tests/test_validation_result.py::test_summary_counts_severity PASSED     [ 88%]
+tests/test_validation_result.py::test_json_report_generation PASSED      [ 90%]
+tests/test_validation_result.py::test_empty_report_is_eligible PASSED    [ 92%]
+tests/test_validation_result.py::test_add_rejects_invalid_object PASSED  [ 94%]
+tests/test_validation_result.py::test_configuration_controls_warning_policy PASSED [ 96%]
+tests/test_validation_result.py::test_invalid_policy_severity_rejected PASSED [ 98%]
+tests/test_validation_result.py::test_configuration_controls_error_blocking PASSED [100%]
+
+============================== 54 passed in 0.09s ==============================
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /home/preksha/LIBRARY_VALIDATION_FRAMEWORK/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/preksha/LIBRARY_VALIDATION_FRAMEWORK
+configfile: pytest.ini
+collecting ... collected 3 items
+
+tests/test_fault_injection.py::test_negative_delay_detection PASSED      [ 33%]
+tests/test_fault_injection.py::test_original_library_is_clean PASSED     [ 66%]
+tests/test_fault_injection.py::test_faulty_library_is_separate PASSED    [100%]
+
+============================== 3 passed in 0.03s ===============================
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /home/preksha/LIBRARY_VALIDATION_FRAMEWORK/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/preksha/LIBRARY_VALIDATION_FRAMEWORK
+configfile: pytest.ini
+collecting ... collected 5 items
+
+tests/test_release_report.py::test_all_stages_pass_make_report_review_required PASSED [ 20%]
+tests/test_release_report.py::test_failed_stage_blocks_release PASSED    [ 40%]
+tests/test_release_report.py::test_missing_csv_raises_error PASSED       [ 60%]
+tests/test_release_report.py::test_missing_required_columns_raises_error PASSED [ 80%]
+tests/test_release_report.py::test_invalid_status_raises_error PASSED    [100%]
+
+============================== 5 passed in 0.04s ===============================
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /home/preksha/LIBRARY_VALIDATION_FRAMEWORK/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/preksha/LIBRARY_VALIDATION_FRAMEWORK
+configfile: pytest.ini
+collecting ... collected 6 items
+
+tests/test_release_policy.py::test_warning_requires_manual_approval PASSED [ 16%]
+tests/test_release_policy.py::test_approved_warning_allows_release PASSED [ 33%]
+tests/test_release_policy.py::test_error_blocks_release PASSED           [ 50%]
+tests/test_release_policy.py::test_error_blocks_even_if_warning_is_approved PASSED [ 66%]
+tests/test_release_policy.py::test_info_does_not_block_release PASSED    [ 83%]
+tests/test_release_policy.py::test_invalid_severity_is_rejected PASSED   [100%]
+
+============================== 6 passed in 0.01s ===============================
