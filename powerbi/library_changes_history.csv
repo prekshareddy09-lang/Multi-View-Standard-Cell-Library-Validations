@@ -1,0 +1,2 @@
+run_id,code,cell,change_type,severity,old_value,new_value,message,pin,timing_attribute,percentage_change,calculated_percentage_change
+c386aa12a1ca77724573,AREA-CHANGE,NAND2_X1,AREA_CHANGED,WARNING,1.5,1.6,Area changed from 1.5 to 1.6,,,,6.6667
