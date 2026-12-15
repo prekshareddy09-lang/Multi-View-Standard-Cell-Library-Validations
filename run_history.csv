@@ -1,0 +1,2 @@
+run_id,run_timestamp,project,library,library_version,framework_version,total_stages,passed_stages,failed_stages,total_findings,info_count,warning_count,error_count,critical_count,total_library_changes,change_info_count,change_warning_count,change_error_count,release_blocked,validation_status,policy_status,approved,blocking_errors,pending_warnings,final_release_status
+c386aa12a1ca77724573,2026-12-04T10:10:47.635641+00:00,Standard Cell Library Validation Framework,sample_stdcell,1.0,2.0.0,13,13,0,13,13,0,0,0,1,0,1,0,False,ELIGIBLE,REVIEW_REQUIRED,False,0,1,REVIEW_REQUIRED
